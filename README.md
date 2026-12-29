@@ -325,7 +325,7 @@ The ViVQA dataset is from Tran et al., "ViVQA: Vietnamese Visual Question Answer
 
 ## Citation
 
-If you use this work in your research, please cite our paper.
+If our work helps with your research, please cite our paper using the BibTeX entry below.
 
 ```bibtex
 @inbook{Bui_2026,
