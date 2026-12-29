@@ -1,6 +1,11 @@
-# Vietnamese Visual Question Answering with BEiT-3 and PhoBERT
+# Advancing Vietnamese Visual Question Answering via Adapter-Augmented Cross-Lingual Embedding Integration
 
-This repository contains the thesis experiments on ViVQA, a Vietnamese visual question answering benchmark. It provides data preparation, fine-tuning, inference and evaluation scripts for BEiT-3 and for six other vision-language models used as comparisons.
+**Minh Bui, Phuc Do The, Huy Tien Nguyen, and Tung Le**<br>
+Faculty of Information Technology, University of Science, VNU-HCM
+
+[ACIIDS 2026 paper](https://doi.org/10.1007/978-981-92-0068-9_32) · [Citation](#citation)
+
+This repository contains the experiments from our paper on Vietnamese visual question answering using the ViVQA benchmark. It includes data preparation, fine-tuning, inference and evaluation scripts for BEiT-3, BLIP and BLIP-2, along with additional thesis experiments on four other models.
 
 All models treat ViVQA as closed-set answer classification: a head on top of the fused image-question representation predicts one answer from a fixed answer dictionary. Two settings are compared:
 
@@ -315,5 +320,24 @@ The ViVQA dataset is from Tran et al., "ViVQA: Vietnamese Visual Question Answer
   booktitle={Findings of the Association for Computational Linguistics: EMNLP 2020},
   pages={1037--1042},
   year={2020}
+}
+```
+
+## Citation
+
+If you use this work in your research, please cite our paper.
+
+```bibtex
+@inbook{Bui_2026,
+  title     = {Advancing Vietnamese Visual Question Answering via Adapter-Augmented Cross-Lingual Embedding Integration},
+  author    = {Bui, Minh and The, Phuc Do and Nguyen, Huy Tien and Le, Tung},
+  booktitle = {Recent Challenges in Intelligent information and Database Systems},
+  publisher = {Springer Nature Singapore},
+  year      = {2026},
+  pages     = {477--491},
+  isbn      = {9789819200689},
+  issn      = {1865-0937},
+  doi       = {10.1007/978-981-92-0068-9_32},
+  url       = {https://doi.org/10.1007/978-981-92-0068-9_32}
 }
 ```
